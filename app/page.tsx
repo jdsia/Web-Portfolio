@@ -28,24 +28,24 @@ export default function Home() {
       <main className="w-full my-auto py-8 md:py-16 grid grid-cols-1 md:grid-cols-12 gap-y-14 md:gap-x-8 items-start">
         {/* Left Sticky Column: Bio */}
         <aside className="md:col-span-4 md:sticky md:top-16 space-y-5">
-          <p className="text-[12px] font-medium uppercase tracking-[0.1em] text-[#111111]">
+          <h1 className="text-[22px] sm:text-[24px] font-medium uppercase tracking-[0.06em] leading-[1.2] text-[#111111]">
             ETHAN SIA
-          </p>
+          </h1>
           <div
-            className="space-y-3 max-w-[320px]"
+            className="space-y-3 max-w-[340px]"
             style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             <p className="text-[16px] font-medium leading-[1.5] text-[#111111]">
               Shipping software that works.
             </p>
-            <p className="text-[14px] leading-[1.7] text-[#444444]">
+            <p className="text-[15px] leading-[1.65] text-[#444444]">
               CS @ DLSU.
               <br />
               Full-stack software engineer specializing in React, TypeScript,
               Node.js, and AI-driven development.
             </p>
           </div>
-          <div className="pt-1 flex flex-wrap gap-x-5 gap-y-2 text-[11px] tracking-[0.06em] uppercase text-[#666666]">
+          <div className="pt-1 flex flex-wrap gap-x-5 gap-y-2 text-[11px] tracking-[0.06em] uppercase text-[#555555]">
             <a
               href={RESUME_URL}
               target="_blank"
@@ -68,9 +68,9 @@ export default function Home() {
         <div className="md:col-span-7 md:col-start-6 space-y-20">
           {/* Experience Section */}
           <section id="experience">
-            <p className="text-[11px] uppercase tracking-[0.08em] text-[#999999] mb-4">
+            <h2 className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#666666] mb-4">
               EXPERIENCE
-            </p>
+            </h2>
 
             <ul>
               {EXPERIENCES.map((exp, idx) => {
@@ -93,16 +93,16 @@ export default function Home() {
                     }`}
                   >
                     {/* Summary Row */}
-                    <div className="flex items-baseline justify-between gap-4 py-3.5 text-[12px] tracking-[0.02em]">
+                    <div className="flex items-baseline justify-between gap-4 py-3.5 text-[13px] tracking-[0.02em]">
                       <div className="flex items-baseline gap-8 sm:gap-14 md:gap-20 min-w-0">
-                        <span className="text-[#888888] tabular-nums shrink-0">
+                        <span className="text-[#666666] tabular-nums shrink-0">
                           {num}/
                         </span>
                         <span
                           className={`relative inline-block transition-transform duration-200 ease-in-out ${
                             open
                               ? "translate-x-1 text-[#000000]"
-                              : "text-[#222222]"
+                              : "text-[#111111]"
                           }`}
                         >
                           {exp.role}
@@ -116,7 +116,7 @@ export default function Home() {
                         </span>
                       </div>
 
-                      <span className="text-[#444444] text-[11px] tabular-nums shrink-0 text-right">
+                      <span className="text-[#555555] text-[12px] tabular-nums shrink-0 text-right">
                         {exp.period}
                       </span>
                     </div>
@@ -131,20 +131,20 @@ export default function Home() {
                     >
                       <div className="overflow-hidden">
                         <div className="pl-12 sm:pl-[5rem] md:pl-[6.5rem] pb-6 pt-1 space-y-3">
-                          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[10px] uppercase tracking-[0.08em] text-[#777777]">
+                          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] uppercase tracking-[0.08em] text-[#555555]">
                             {exp.subtitles.map((sub, sIdx) => (
                               <span key={sIdx}>{sub}</span>
                             ))}
                           </div>
 
                           {exp.tags && exp.tags.length > 0 && (
-                            <p className="text-[10px] uppercase tracking-[0.08em] text-[#999999]">
+                            <p className="text-[11px] uppercase tracking-[0.08em] text-[#666666]">
                               {exp.tags.join(" · ")}
                             </p>
                           )}
 
                           <ul
-                            className="space-y-2 text-[13px] leading-[1.65] text-[#333333] max-w-2xl"
+                            className="space-y-2.5 text-[15px] leading-[1.65] text-[#222222] max-w-[62ch]"
                             style={{
                               fontFamily: "var(--font-inter), sans-serif",
                             }}
@@ -154,7 +154,7 @@ export default function Home() {
                               : [exp.description]
                             ).map((bullet, bIdx) => (
                               <li key={bIdx} className="flex gap-2.5">
-                                <span className="text-[#999999] select-none">
+                                <span className="text-[#666666] select-none">
                                   —
                                 </span>
                                 <span>{bullet}</span>
@@ -166,7 +166,7 @@ export default function Home() {
                             exp.extraSubtitles.map((extra, exIdx) => (
                               <p
                                 key={exIdx}
-                                className="text-[10px] uppercase tracking-[0.08em] text-[#666666] pt-1"
+                                className="text-[11px] uppercase tracking-[0.08em] text-[#555555] pt-1"
                               >
                                 {extra}
                               </p>
@@ -182,9 +182,9 @@ export default function Home() {
 
           {/* Projects Section */}
           <section id="projects">
-            <p className="text-[11px] uppercase tracking-[0.08em] text-[#999999] mb-4">
+            <h2 className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#666666] mb-4">
               PROJECTS
-            </p>
+            </h2>
 
             <ul>
               {PROJECTS.map((project, idx) => {
@@ -210,16 +210,16 @@ export default function Home() {
                     }`}
                   >
                     {/* Summary Row */}
-                    <div className="flex items-baseline justify-between gap-4 py-3.5 text-[12px] tracking-[0.02em]">
+                    <div className="flex items-baseline justify-between gap-4 py-3.5 text-[13px] tracking-[0.02em]">
                       <div className="flex items-baseline gap-8 sm:gap-14 md:gap-20 min-w-0">
-                        <span className="text-[#888888] tabular-nums shrink-0">
+                        <span className="text-[#666666] tabular-nums shrink-0">
                           {num}/
                         </span>
                         <span
                           className={`relative inline-block transition-transform duration-200 ease-in-out ${
                             open
                               ? "translate-x-1 text-[#000000]"
-                              : "text-[#222222]"
+                              : "text-[#111111]"
                           }`}
                         >
                           {project.title}
@@ -244,19 +244,19 @@ export default function Home() {
                     >
                       <div className="overflow-hidden">
                         <div className="pl-12 sm:pl-[5rem] md:pl-[6.5rem] pb-6 pt-1 space-y-4">
-                          <p className="text-[10px] uppercase tracking-[0.08em] text-[#999999]">
+                          <p className="text-[11px] uppercase tracking-[0.08em] text-[#666666]">
                             {project.technologies.join(" · ")}
                           </p>
 
                           <ul
-                            className="space-y-2 text-[13px] leading-[1.65] text-[#333333] max-w-2xl"
+                            className="space-y-2.5 text-[15px] leading-[1.65] text-[#222222] max-w-[62ch]"
                             style={{
                               fontFamily: "var(--font-inter), sans-serif",
                             }}
                           >
                             {project.bullets.map((bullet, bIdx) => (
                               <li key={bIdx} className="flex gap-2.5">
-                                <span className="text-[#999999] select-none">
+                                <span className="text-[#666666] select-none">
                                   —
                                 </span>
                                 <span>{bullet}</span>
@@ -288,10 +288,10 @@ export default function Home() {
 
           {/* Contact Section */}
           <section id="contact" className="pt-2">
-            <p className="text-[11px] uppercase tracking-[0.08em] text-[#999999] mb-4">
+            <h2 className="text-[11px] font-medium uppercase tracking-[0.08em] text-[#666666] mb-4">
               CONTACT
-            </p>
-            <div className="flex flex-wrap gap-x-8 gap-y-3 text-[12px]">
+            </h2>
+            <div className="flex flex-wrap gap-x-8 gap-y-3 text-[13px]">
               <a
                 href="mailto:siaethan83@gmail.com"
                 className="hover:opacity-55 transition-opacity duration-200 ease-in-out"
@@ -320,7 +320,7 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <footer className="pt-12 flex items-center justify-between text-[11px] text-[#777777]">
+      <footer className="pt-12 flex items-center justify-between text-[11px] text-[#666666]">
         <span>2026</span>
         <span className="uppercase tracking-[0.08em]">MANILA, PH</span>
       </footer>
